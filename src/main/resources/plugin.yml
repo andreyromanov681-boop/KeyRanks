@@ -1,0 +1,16 @@
+name: KeyRanks
+version: 1.0.0
+main: ru.keyranks.KeyRanks
+api-version: '1.21'
+softdepend: [LuckPerms, Vault]
+commands:
+  key:
+    description: KeyRanks command
+    usage: /key help
+permissions:
+  key.use:
+    default: true
+  key.curator:
+    default: op
+  key.admin:
+    default: op
