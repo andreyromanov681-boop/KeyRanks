@@ -1,0 +1,20 @@
+default-time: "-1"
+max-uses: 1
+antibruteforce:
+  max-attempts: 5
+  window-seconds: 60
+discord-webhook: ""
+messages:
+  prefix: "<gold>[KeyRanks]</gold> "
+  no-permission: "<red>Недостаточно прав.</red>"
+  player-only: "<red>Команда доступна только игроку.</red>"
+  blacklisted: "<red>Вы в чёрном списке.</red>"
+  invalid-key: "<red>Ключ недействителен, истёк или исчерпан.</red>"
+  success: "<green>Вы получили ранг {rank}!</green>"
+ranks:
+  vip:
+    group: "vip"
+    display: "<aqua>VIP</aqua>"
+  premium:
+    group: "premium"
+    display: "<gold>PREMIUM</gold>"
